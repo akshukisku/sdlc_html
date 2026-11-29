@@ -3,10 +3,10 @@
   "version": "1.0.0",
   "description": "SDLC HTML Project",
   "main": "index.js",
-  "scripts": {
-    "build": "tailwindcss -i ./src/style.css -o ./output.css",
-    "dev": "tailwindcss -i ./src/style.css -o ./output.css --watch"
-  },
+ "scripts": {
+  "build": "tailwindcss -i ./src/style.css -o ./dist/output.css",
+  "dev": "tailwindcss -i ./src/style.css -o ./dist/output.css --watch"
+},
   "keywords": [],
   "type": "commonjs",
   "dependencies": {
